@@ -1,73 +1,102 @@
-# 👋 Приветствую! Я Гульназ Мусина — AI-разработчик & Инженер генеративного ИИ
+<div align="center">
 
-Управленец с 23-летним бэкграундом и эксперт в области AI-автоматизации. Совмещаю понимание бизнес-процессов с вайб-кодингом и Prompt Engineering. Фокус — проектирование ИИ-агентов и быстрое создание масштабируемых MVP.
+# Гульназ Мусина
 
----
+**AI Product Manager / Product Owner**
 
-## 🛠 Мой технологический стек & AI-компетенции
+Создаю AI-продукты полного цикла: от проблемы и метрик до архитектуры, MVP и внедрения.
+20+ лет в финансах, B2B-консалтинге и управлении · Самара · удалённо / гибрид / офис
 
-- **AI & Prompt Engineering:** Prompt Chaining, Agentic AI, RAG (Metadata-Driven), оптимизация контекста LLM (Token Economy), работа в Cursor / Cline, модели OpenAI, Anthropic, DeepSeek, YandexGPT, GigaChat.
-- **Backend-разработка:** Java 17, Spring Boot 3.x, Spring Data JPA (Hibernate), PostgreSQL 15, REST API, Maven; Python, FastAPI, SQLAlchemy (async), Pydantic v2, Alembic, SQLite; TypeScript, C#.
-- **Инфраструктура и DevOps:** Docker, Docker Compose, Git, Yandex Cloud (Ubuntu VM), скрипты CI/CD-автодеплоя, логирование и мониторинг.
-- **Комплаенс и безопасность:** ФЗ-152 (персональные данные), ФЗ-115 (AML), локальная анонимизация/токенизация данных, суверенные LLM-провайдеры.
-- **Управление:** Product Ownership, системный анализ, руководство командами, техническая документация.
+[![Сайт](https://img.shields.io/badge/website-aillix.ru-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://aillix.ru/about)
+[![Резюме](https://img.shields.io/badge/resume-PDF-B91C1C?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://aillix.ru/about/musina-gulnaz-ai-product-manager.pdf)
+[![Telegram](https://img.shields.io/badge/Telegram-GulnazM1101-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/GulnazM1101)
+[![Email](https://img.shields.io/badge/email-gmusina@list.ru-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gmusina@list.ru)
 
----
-
-## 🚀 Ключевые AI-проекты (Live MVPs)
-
-### 1. FinTech Compliance AI-Orchestrator — Java / Spring Boot · Live MVP
-
-> Production-ready микросервис AML-комплаенса для российского финтеха и банков: ИИ-агент проводит скоринг подозрительных транзакций с полным соблюдением **ФЗ-115** и **ФЗ-152**.
-
-- **Стек:** Java 17, Spring Boot 3.2.5, Spring Data JPA + Hibernate, PostgreSQL 15, Spring RestTemplate, Docker / Docker Compose, Yandex Cloud.
-- **Архитектура (ООП):** паттерн **Strategy** (`LlmProvider` → mock / YandexGPT / GigaChat), **Factory** (`LlmProviderFactory` с graceful fallback), **Repository** (`AuditLogRepository`), Dependency Injection через Spring-контейнер.
-- **Пайплайн:** Анонимизация ПДн → вызов суверенной LLM → деанонимизация отчёта. Карта замен хранится только в памяти JVM, в аудит-лог попадают лишь метаданные.
-- **Эндпоинты:** `POST /api/v1/compliance/check`, `POST /api/v1/compliance/check-raw`, `GET /api/v1/compliance/info`, `GET /api/v1/health`.
-- 🔗 Исходный код: [github.com/markmus11012020-max/FinTech-Compliance-AI-Orchestrator](https://github.com/markmus11012020-max/FinTech-Compliance-AI-Orchestrator)
-- 🟢 Живое демо (Swagger UI / OpenAPI): **http://158.160.152.145:8080/swagger-ui.html** · спецификация: http://158.160.152.145:8080/api-docs
-
-### 2. Helpdesk AI Backend — Python / FastAPI · Live MVP
-
-> Асинхронный ИИ-сервис классификации и маршрутизации обращений. B2B Enterprise ready · ФЗ-152 · PostgreSQL · YandexGPT / GigaChat.
-
-- **Функции:** асинхронный триаж обращений (`POST /api/v1/tickets/triage`), 4 категории (`billing`, `support`, `complaint`, `other`), уровни уверенности с автоэскалацией, API-key guard, rate limiting, fail-safe fallback при сбое LLM.
-- 🔗 Исходный код: [github.com/markmus11012020-max/helpdesk-ai-backend](https://github.com/markmus11012020-max/helpdesk-ai-backend)
-- 🟢 Живое демо (Live API / Swagger UI): **http://158.160.152.145:8000/docs**
-
-### 3. Universal AI SQL Assistant — Python · Metadata-Driven RAG
-
-> ИИ-ассистент генерации enterprise-level SQL (PostgreSQL) по бизнес-требованиям на естественном языке. Динамический Context Injection из `app_metadata.json`, ультра-экономная Token Economy (Prompt Caching, Stop Sequences), строгий DWH-валидатор UPPERCASE / `UPPER()`.
-- 🔗 [github.com/markmus11012020-max/universal-ai-sql-assistant](https://github.com/markmus11012020-max/universal-ai-sql-assistant)
-
-### 4. AI Client Report Generator — Python · Автоматизация документов
-
-> Сквозная генерация PDF-отчётов с помощью LLM и HTML-шаблонов: отчёт по диалогу с клиентом, бриф на дизайн сайта, карточка товара для маркетплейса. Стек: Flask, Jinja2, WeasyPrint, Pillow.
-- 🔗 [github.com/markmus11012020-max/AI-Client-Report-Generator](https://github.com/markmus11012020-max/AI-Client-Report-Generator)
-
-### 5. Lead Intake Service — FastAPI · MVP
-
-> Прототип сервиса приёма и логирования заявок (лидов) с валидацией данных и сохранением в SQLite; интерактивная документация Swagger UI.
-- 🔗 [github.com/markmus11012020-max/MVP_lead-intake-service](https://github.com/markmus11012020-max/MVP_lead-intake-service)
-
-### 6. Telegram AI-агенты и VK-боты — Python
-
-> Асинхронные боты с управлением сессиями и токенами: ИИ-боты на GPT, бот-резюме для HR-скрининга, туристический VK-бот, бот погоды.
-- 🔗 [TG-BOT-GPT](https://github.com/markmus11012020-max/TG-BOT-GPT) · [Resume-TG-bot](https://github.com/markmus11012020-max/Resume-TG-bot) · [vk-bot-travel-agent](https://github.com/markmus11012020-max/vk-bot-travel-agent)
+</div>
 
 ---
 
-## 🎓 Образование и квалификация
+## О себе
 
-- **РАНХиГС** (Июль 2026): Удостоверение о повышении квалификации по программе *«Специалист по ИИ-инструментам: запросы и автоматизация без кода»*.
-- **ZeroCoder**: Курс «Промт-инженер / вайб-кодер», сентябрь 2026.
-- **СГЭА (Самара)**: Высшее экономическое образование (Экономическая теория, Организация рынка ценных бумаг).
-- **ФСФР**: Серия 2.0 — сертификат.
+AI Product Manager / Product Owner с опытом более 20 лет в финансах, B2B-консалтинге и управлении. Последние 2,5 года создаю AI-продукты: **Call-Pilot**, **КликЮрист** и студию **Aillix**. Веду полный цикл — дискавери → требования и метрики → архитектура → MVP → пилот → поддержка. Специализация: AI-агенты, RAG, HITL, автоматизация QA и поддержки, комплаенс 152-ФЗ.
+
+## Что я делаю
+
+- **Продукт:** discovery, проблемные интервью, метрики, roadmap, MVP, пилот, юнит-экономика.
+- **Архитектура:** LLM- и RAG-пайплайны, агенты, HITL, интеграции с CRM (Bitrix24, amoCRM), телефонией (Oktell) и API.
+- **Качество:** 10 критериев QA, auto-pass и очередь исключений, PII-маскирование, аудит решений, on-prem.
+- **Команда:** требования и приоритизация, коммуникация с бизнесом, сопровождение внедрения до измеримого эффекта.
+
+## Проекты
+
+### 🎧 Call-Pilot — AI-постобработка и QA звонков
+
+AI заполняет карточку звонка, оператор подтверждает, CRM получает финальную версию. QA проверяет 100% звонков вместо 2–5%.
+
+**Результат:** 100% QA, 10 критериев в каждом звонке, 0,27 ₽ за разбор, пилот за 2 недели.
+
+`FastAPI` `DeepSeek` `PostgreSQL` `Docker` · [call-pilot.ru](https://call-pilot.ru)
+
+### ⚖️ КликЮрист — юридический AI-сервис
+
+Разбор ситуации, чек-лист действий и готовый документ. Маскировка ПДн, проверка источников, PDF и оплата по шагам.
+
+**Результат:** публичный сервис с тарифами 99–295 ₽ и оплатой через Robokassa.
+
+[clickjurist.ru](https://clickjurist.ru)
+
+### 🧠 Aillix — студия AI-решений
+
+Агенты, RAG, автоматизация процессов и торговые боты. Публичный сайт с услугами, кейсами, калькулятором и FAQ.
+
+`Next.js` `FastAPI` `PostgreSQL` `Docker` · [aillix.ru](https://aillix.ru)
+
+### 🏆 Финалист хакатона «Инвест-премаркет» Т-Инвест
+
+AI-агент для инвестиционного премаркета: `LangGraph` `RAG` `T-Invest MCP` `HITL`
+
+[WORK-Premarket-2111](https://github.com/markmus11012020-max/WORK-Premarket-2111)
+
+## Open-source
+
+| Проект | Что внутри |
+|---|---|
+| [FinTech Compliance AI Orchestrator](https://github.com/markmus11012020-max/FinTech-Compliance-AI-Orchestrator) | AML-комплаенс на Java/Spring Boot: ФЗ-115 и ФЗ-152, Strategy/Factory, YandexGPT/GigaChat |
+| [Helpdesk AI Backend](https://github.com/markmus11012020-max/helpdesk-ai-backend) | Асинхронный триаж обращений на FastAPI: автоэскалация, API-key guard, rate limiting |
+| [Universal AI SQL Assistant](https://github.com/markmus11012020-max/universal-ai-sql-assistant) | Metadata-driven RAG для генерации SQL по бизнес-требованиям |
+| [AI Client Report Generator](https://github.com/markmus11012020-max/AI-Client-Report-Generator) | Генерация PDF-отчётов через LLM и HTML-шаблоны |
+| [Telegram и VK-боты](https://github.com/markmus11012020-max?tab=repositories&q=bot) | ИИ-боты, бот-резюме для HR-скрининга, туристический VK-бот |
+
+Всего **44 публичных репозитория** → [github.com/markmus11012020-max](https://github.com/markmus11012020-max)
+
+## Стек
+
+- **AI/LLM:** Prompt Engineering, Prompt Chaining, Agentic AI, RAG, HITL, Token Economy, LangGraph, MCP; OpenAI, Anthropic, DeepSeek, YandexGPT, GigaChat.
+- **Backend:** Python (async), FastAPI, SQLAlchemy, Pydantic, PostgreSQL, Java 17, Spring Boot, TypeScript.
+- **Инфраструктура:** Docker, Docker Compose, Git, CI/CD-автодеплой, Yandex Cloud, логирование и мониторинг.
+- **Комплаенс:** ФЗ-152, ФЗ-115, PII-маскирование, суверенные LLM-провайдеры, on-prem.
+
+## Цифры
+
+- **2** собственных AI-сервиса · **3** публичных AI-продукта
+- **100%** звонков проходят QA · **0,27 ₽** стоимость AI-разбора
+- **20+** лет в финансах и управлении · **44** публичных репозитория
+
+## Образование
+
+- **РАНХиГС**, 2026 — «Специалист по ИИ-инструментам: запросы и автоматизация без кода».
+- **Самарская государственная экономическая академия**, 2004 — экономическая теория.
+- **ФСФР**, серия 2.0 — профессиональный сертификат финансового рынка.
+- **ZeroCoder**, 2026 — «Промт-инженер / вайб-кодер».
+
+## Контакты
+
+- 🌐 [aillix.ru/about](https://aillix.ru/about) · [резюме PDF](https://aillix.ru/about/musina-gulnaz-ai-product-manager.pdf) · [DOCX](https://aillix.ru/about/musina-gulnaz-ai-product-manager.docx)
+- 💬 Telegram: [@GulnazM1101](https://t.me/GulnazM1101)
+- 📧 gmusina@list.ru
+- 📱 +7 (962) 609-00-01
+- 📍 Самара · удалённо / гибрид / офис
 
 ---
 
-## 📬 Контакты для связи
-
-- 📱 **Телефон / Telegram:** +7 (962) 609-00-01 / [@GulnazM1101](https://t.me/GulnazM1101)
-- 📧 **Email:** gmusina@list.ru
-- 📍 **Локация:** Самара (готова к удаленной работе или офису)
+<sub>Обновлено: ноябрь 2026</sub>
