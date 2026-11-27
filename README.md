@@ -18,13 +18,14 @@
 
 ## О себе
 
-AI Product Manager / Product Owner с опытом более 20 лет в финансах, B2B-консалтинге и управлении. Последние 2,5 года создаю AI-продукты: **Call-Pilot**, **КликЮрист** и студию **Aillix**. Веду полный цикл — дискавери → требования и метрики → архитектура → MVP → пилот → поддержка. Специализация: AI-агенты, RAG, HITL, автоматизация QA и поддержки, комплаенс 152-ФЗ.
+AI Product Manager / Product Owner с опытом более 20 лет в финансах, B2B-консалтинге и управлении. Последние 2,5 года создаю AI-продукты: **Call-Pilot**, **КликЮрист**, студию **Aillix** и open-source **EduAgent**. Веду полный цикл — дискавери → требования и метрики → архитектура → MVP → пилот → поддержка. Специализация: AI-агенты, RAG, HITL, автоматизация QA и поддержки, комплаенс 152-ФЗ.
 
 ## Что я делаю
 
 - **Продукт:** discovery, проблемные интервью, метрики, roadmap, MVP, пилот, юнит-экономика.
 - **Архитектура:** LLM- и RAG-пайплайны, агенты, HITL, интеграции с CRM (Bitrix24, amoCRM), телефонией (Oktell) и API.
 - **Качество:** 10 критериев QA, auto-pass и очередь исключений, PII-маскирование, аудит решений, on-prem.
+- **EdTech:** LMS/СДО, генерация учебных материалов, HITL-проверка, Moodle Web Services и встраиваемый виджет.
 - **Команда:** требования и приоритизация, коммуникация с бизнесом, сопровождение внедрения до измеримого эффекта.
 
 ## Проекты
@@ -51,6 +52,14 @@ AI заполняет карточку звонка, оператор подтв
 
 `Next.js` `FastAPI` `PostgreSQL` `Docker` · [aillix.ru](https://aillix.ru)
 
+### 🎓 EduAgent — AI-слой для СДО
+
+AI-платформа для учебных курсов: RAG-ассистент с цитатами на страницы и слайды, генерация тестов по Bloom, заданий с рубриками и презентаций PPTX, проверка преподавателем, интеграция с Moodle и встраиваемый виджет.
+
+**Результат:** open-source MVP: 10 backend-тестов в CI, eval hit@5 = 1.0 на демо-наборе, экспорт Moodle XML/GIFT/DOCX/PPTX.
+
+`FastAPI` `Next.js` `PostgreSQL` `pgvector` `Redis` `Docker` · [GitHub](https://github.com/markmus11012020-max/EduAgent)
+
 ### 🏆 Финалист хакатона «Инвест-премаркет» Т-Инвест
 
 AI-агент для инвестиционного премаркета: `LangGraph` `RAG` `T-Invest MCP` `HITL`
@@ -61,26 +70,27 @@ AI-агент для инвестиционного премаркета: `LangG
 
 | Проект | Что внутри |
 |---|---|
+| [EduAgent](https://github.com/markmus11012020-max/EduAgent) | AI-слой для СДО: RAG-чат с цитатами, генерация тестов и презентаций, HITL, Moodle, OpenAI/Ollama/vLLM |
 | [FinTech Compliance AI Orchestrator](https://github.com/markmus11012020-max/FinTech-Compliance-AI-Orchestrator) | AML-комплаенс на Java/Spring Boot: ФЗ-115 и ФЗ-152, Strategy/Factory, YandexGPT/GigaChat |
 | [Helpdesk AI Backend](https://github.com/markmus11012020-max/helpdesk-ai-backend) | Асинхронный триаж обращений на FastAPI: автоэскалация, API-key guard, rate limiting |
 | [Universal AI SQL Assistant](https://github.com/markmus11012020-max/universal-ai-sql-assistant) | Metadata-driven RAG для генерации SQL по бизнес-требованиям |
 | [AI Client Report Generator](https://github.com/markmus11012020-max/AI-Client-Report-Generator) | Генерация PDF-отчётов через LLM и HTML-шаблоны |
 | [Telegram и VK-боты](https://github.com/markmus11012020-max?tab=repositories&q=bot) | ИИ-боты, бот-резюме для HR-скрининга, туристический VK-бот |
 
-Всего **44 публичных репозитория** → [github.com/markmus11012020-max](https://github.com/markmus11012020-max)
+Всего **45 публичных репозиториев** → [github.com/markmus11012020-max](https://github.com/markmus11012020-max)
 
 ## Стек
 
-- **AI/LLM:** Prompt Engineering, Prompt Chaining, Agentic AI, RAG, HITL, Token Economy, LangGraph, MCP; OpenAI, Anthropic, DeepSeek, YandexGPT, GigaChat.
-- **Backend:** Python (async), FastAPI, SQLAlchemy, Pydantic, PostgreSQL, Java 17, Spring Boot, TypeScript.
+- **AI/LLM:** Prompt Engineering, Prompt Chaining, Agentic AI, RAG, HITL, Token Economy, LangGraph, MCP; OpenAI, Anthropic, DeepSeek, YandexGPT, GigaChat; локальные Ollama, LM Studio, vLLM.
+- **Backend:** Python (async), FastAPI, SQLAlchemy, Pydantic, PostgreSQL, pgvector, Redis, Java 17, Spring Boot, TypeScript.
 - **Инфраструктура:** Docker, Docker Compose, Git, CI/CD-автодеплой, Yandex Cloud, логирование и мониторинг.
 - **Комплаенс:** ФЗ-152, ФЗ-115, PII-маскирование, суверенные LLM-провайдеры, on-prem.
 
 ## Цифры
 
-- **2** собственных AI-сервиса · **3** публичных AI-продукта
+- **2** собственных AI-сервиса · **4** публичных AI-продукта
 - **100%** звонков проходят QA · **0,27 ₽** стоимость AI-разбора
-- **20+** лет в финансах и управлении · **44** публичных репозитория
+- **20+** лет в финансах и управлении · **45** публичных репозиториев
 
 ## Образование
 
